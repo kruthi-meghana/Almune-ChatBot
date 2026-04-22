@@ -12,5 +12,4 @@ say “I don’t know” when context is insufficient`
 ` medical diagnosis
 open-ended autonomous agent behavior
 unsupported claims
-answering beyond provided documents
-This is now clean enough to move into specs/design.`
+answering beyond provided documents.`
